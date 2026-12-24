@@ -1,0 +1,7 @@
+# Deny-by-default: this repository tracks the compatibility dossier and tooling only.
+/*
+!/README.md
+!/LICENSE
+!/docs/
+!/scripts/
+!/.gitignore
